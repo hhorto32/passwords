@@ -5,7 +5,7 @@ This repository is a template for publishing a Python project as a website using
 Everything here is plain Markdown. GitHub pages renders markdown as HTML so it is viewable in the browser.
 
 ## Pages in This Site
-
+# here is what I added!
 This home page links to two other Markdown files in the repo. Click them to see linking in action:
 
 - [Markdown examples](about.md) — an example page with embedded tables and images
