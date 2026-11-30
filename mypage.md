@@ -14,4 +14,6 @@ If using plotly, embed otherwise just use a jpg.
 | 113 | WI-6 | WI      |          6 |  39   |  61   |      -22 |       1 | 2026-05-28 |        156 |
 Add something new 
 
+
+
 <iframe src="notebook/notebooks/index.html?week10.ipynb" width="100%" height="600"></iframe>
