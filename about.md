@@ -10,7 +10,7 @@ To add an image, put the image file in the repo and link to it with an exclamati
 ![Bar chart of average US Senate polling by state](average-senate-polling-late-october-nov.png)
 ```
 
-![Bar chart of average US Senate polling by state, split into Democrat, other/undecided, and Republican voter intention](average-senate-polling-late-october-nov.png)
+![Passwords](wordcloud.png)
 
 *Average US Senate polling by state, late October to November 2.*
 
