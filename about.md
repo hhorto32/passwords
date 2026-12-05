@@ -1,34 +1,23 @@
-# Markdown examples
+# Background
 
 [← Back to home](README.md)
 
-### Images
+![Passwords](wordcloud2.png)
 
-To add an image, put the image file in the repo and link to it with an exclamation mark in front:
+Passwords are an odd part of having a computer - we need them to differentiate our information and to keep it secret from others. They need to be memorable enough to us, but also tricky enough so that someone else can’t easily guess them. Over time, the rules around passwords has evolved - something to the tune of: make sure that it’s 8 characters, has one number and one uppercase letter, etc. Resetting passwords also hampers security, as a common pattern is to use L33t speak (changing letters for numbers/characters that are similar - Late = L@t3)
 
-```markdown
-![Bar chart of average US Senate polling by state](average-senate-polling-late-october-nov.png)
-```
-
+### What is this project about?
+My project was designed for me to have a better sense of passwords: 
+- *Are people getting better with them?*
+- *What actually works?*
+- *Is complexity better or is length better?*
+  
+### My data set: [weakpass](www.weakpass.com), 
+This is a hacking website that has a repository of wordlists for security professionals, both hashed and unhashed. Its creator lives currently in the Netherlands. This data set was challenging to figure out exactly where it was found - the website appears to be an anonymous Russian chat room source: [forum.antichat.ru](https://forum.antichat.ru/threads/281655/).  I am unclear on how old the data is and how it was created originally. It came with a list of hashed and unhashed passwords. I will be using only the unhashed passwords. 
+- The data set used contained 1 million passwords. 
+- Secondary password set used: 12.1 million passwords. 
 ![Passwords](wordcloud.png)
 
-*Average US Senate polling by state, late October to November 2.*
-
-The text in the square brackets is the **alt text**.
-
-Markdown images always fill the width of the page. To choose a size, use an HTML `<img>` tag instead. This works on GitHub.com and on the published site:
-
-```html
-<img src="women-artworks.png" alt="Bar chart of artists with the most works with 'women' in the title" width="500">
-```
-
-<img src="women-artworks.png" alt="Bar chart of artists with the most works with 'women' in the title. Edgar Degas has the most, with 14." width="500">
-
-*Artists with the most works with "women" in the title.*
-
-### Tables
-
-Markdown tables use `|` to separate columns, and a row of dashes under the header row. Add a `:` on the right side of the dashes to right-align a column, which makes numbers easier to compare:
 
 ```markdown
 |       | objectID  | isHighlight |
