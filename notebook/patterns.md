@@ -5,8 +5,8 @@
 ## Visual connections: 
 - Last row of the keyboard: *zxcvbnm*
 - First line pattern: *1092938457*
-![bargraph_popular](bargraph/popular.png)
-![bargraph_bad](bargraph/bad.png)
+![bargraph_popular](/bargraph/popular.png)
+![bargraph_bad](/bargraph/bad.png)
 
 ## Personal Information: 
 - Using email as a password: *_____@gmail.com*
