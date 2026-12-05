@@ -13,16 +13,16 @@
 - Using password as a password: *password*
 - First names: *William, Daniel*
 - Dates: *19…*
-![bargraph_personal](bargraph/numbers.png)
+![bargraph_personal](/bargraph/numbers.png)
 CHART HERE
 
 ## Profanity:
-![bargraph_swearing](bargraph/profanity.png)
+![bargraph_swearing](/bargraph/profanity.png)
 
 ## Christianity: 
-![bargraph_religion](bargraph/religion.png)
+![bargraph_religion](/bargraph/religion.png)
 
 ## Animals:
 Monkey & Dragon are the most popular passwords involving animals. 
-![bargraph_animals](bargraph/animals.png)
+![bargraph_animals](/bargraph/animals.png)
 
