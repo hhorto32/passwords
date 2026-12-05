@@ -1,4 +1,4 @@
-# Patterns: 
+# Patterns
 
 ## Visual connections: 
 - Last row of the keyboard: *zxcvbnm*
