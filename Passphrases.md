@@ -2,18 +2,36 @@
 
 [HomePage](README.md)
 
+![passphrase photo](\notebook\passphrase.png)
 
-If using plotly, embed otherwise just use a jpg. 
-
-|     | id   | state   |   district |   dem |   rep |   margin |   polls | latest     |   days_old |
-|----:|:-----|:--------|-----------:|------:|------:|---------:|--------:|:-----------|-----------:|
-| 109 | WA-3 | WA      |          3 |  45   |  44   |        1 |       1 | 2026-10-21 |         10 |
-| 110 | WA-5 | WA      |          5 |  46.5 |  53.5 |       -7 |       1 | 2026-05-25 |        159 |
-| 111 | WI-1 | WI      |          1 |  48.5 |  47.5 |        1 |       1 | 2026-10-01 |         30 |
-| 112 | WI-3 | WI      |          3 |  50   |  46   |        4 |       2 | 2026-06-25 |        128 |
-| 113 | WI-6 | WI      |          6 |  39   |  61   |      -22 |       1 | 2026-05-28 |        156 |
-Add something new 
-
-
-
-<iframe src="notebook/notebooks/index.html?week10.ipynb" width="100%" height="600"></iframe>
+| password        |   score |
+|:----------------|--------:|
+| acidajarangel   |       3 | 
+| aromaaxisbath   |       4 | 
+| blotboothbroil  |       4 | 
+| bustcardcheek   |       4 | 
+| chunkclawcloud  |       4 | 
+| conecratecrumb  |       4 | 
+| dabdeandepth    |       3 | 
+| ditchdozedry    |       3 |
+| easelelmessay   |       4 | 
+| fancyfilmflip   |       3 | 
+| foundfrozegig   |       3 | 
+| goodgreengulp   |       3 |
+| hatehulligloo   |       4 | 
+| jetjurorladle   |       4 | 
+| legallintmaker  |       4 | 
+| mochamovienag   |       4 | 
+| nuttyoptpants   |       4 | 
+| permpoachpork   |       4 | 
+| propspushradio  |       3 | 
+| reactrichrock   |       3 |
+| sadlysaxscout   |       4 | 
+| shadeshipsift   |       4 | 
+| skitslicesmile  |       4 | 
+| snuffspotstank  |       4 | 
+| stolestuffsweep |       3 | 
+| talonthightile  |       4 | 
+| trendtuskunion  |       4 | 
+| vestvowelwhole  |       4 | 
+| wirywreckzebra  |       4 | 
