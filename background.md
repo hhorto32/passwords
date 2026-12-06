@@ -12,7 +12,10 @@ My project was designed for me to have a better sense of passwords:
 - *What actually works?*
 - *Is complexity better or is length better?*
   
-### My data set: [weakpass](www.weakpass.com), 
-This is a hacking website that has a repository of wordlists for security professionals, both hashed and unhashed. Its creator lives currently in the Netherlands. This data set was challenging to figure out exactly where it was found - the website appears to be an anonymous Russian chat room source: [forum.antichat.ru](https://forum.antichat.ru/threads/281655/).  I am unclear on how old the data is and how it was created originally. It came with a list of hashed and unhashed passwords. I will be using only the unhashed passwords. 
+### My Primary Data Set: 1 Million Entry Gmail Password Set from [weakpass](www.weakpass.com), 
+Weakpass is a security website that has a repository of wordlists for security professionals, both hashed and unhashed. Its creator lives currently in the Netherlands. This data set was challenging to figure out exactly where it was found - the website appears to be an anonymous Russian chat room source: [forum.antichat.ru](https://forum.antichat.ru/threads/281655/).  I am unclear on how old the data is and how it was created originally. It came with a list of hashed and unhashed passwords. I will be using only the unhashed passwords. 
 - The data set used contained 1 million passwords. 
-- Secondary password set used: 12.1 million passwords. 
+- Secondary password set used from Kaggle: 12.1 million passwords.
+[Next →](patterns.md)
+[← Back to home](README.md)
+  
