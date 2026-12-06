@@ -17,6 +17,37 @@
 
 #### There's a list of common patterns that most of us do because we want to remember our passwords -  we rely on personal (now publically posted information). We use birthdays, birth years, our name, our dog's name, our high school, our religion, our favorite bad words and from this data set, most people used simple number patterns like 12345678 & password. 
 
+##How the Code Worked: 
+
+```python
+popular_items_df = (
+    df["password"]
+    .dropna()
+    .astype(str)
+    .str.split(",")
+    .explode()
+    .str.strip()
+    .value_counts()
+    .rename_axis("password")
+    .reset_index(name="count")
+)
+
+print(popular_items_df.head(10))
+```
+About the Code:
+After making the data frame, I searched for the column labeled password and then I needed a few different pieces to parse each part of the word:
+dropna() - removes any null values
+astype(str) - in Pandas, this takes it and makes the column type into a string. 
+.str.split(",") - since I had a .csv, I knew each new word ended with a comma  
+.explode() - sort of works like a non-aggregated pivot table, where the first row element in a dictionary becomes a column element that sorts the other elements. This can be done row by row or with a concatenation type pattern. 
+.str.strip() - this gets rid of any spaces or extra characters so that the next step works. 
+value_counts - aggregates how many of the same word are in the new list
+rename_axis - originally it didn't have a name
+-reset_index - this was also to rename the new column of aggegate values since this was being reformatted as a data frame. 
+print(popular_items_df.head(10)) - I printed the first 50 terms only, because without truncating the data, it crashed jupyter lab, because my data set was large. 
+
+
+
 ## Visual connections: 
 - Last row of the keyboard: *zxcvbnm*
 - First line pattern: *1092938457*
