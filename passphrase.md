@@ -2,7 +2,7 @@
 
 [HomePage](README.md)
 
-##So, now what? 
+## So, now what? 
 
 Mathematically, passwords even with special charecters are all computationally the same difficulty for a hacker to discover - there is no real differrence between roadrunner and r0@drunn3r. Humans use typical patterns. To avoid this & for better security, security professionals now recommend: 
 ## **Passphrases**
@@ -45,3 +45,4 @@ For the most secure passwords, go for length and randomness - which in the passp
 | wirywreckzebra  |       4 | 
 
 For more information, from the [University of Kentucky](https://its.uky.edu/news/seven-tips-crafting-strong-passphrase)
+[← Back to home](README.md)
