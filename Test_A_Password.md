@@ -9,7 +9,7 @@ This database has a complied list of commonly used password types - including th
 **Sample Passwords:**
 ----------------------
 - b0ndOO7              
--llamachicken05
+- llamachicken05
 - llama1998pizza 
 - Bond07! 
 - b0nd007!
