@@ -1,4 +1,4 @@
-# How Strong is My Password?
+# Test A Password
 
 [← Back to home](README.md)
 
