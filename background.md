@@ -37,8 +37,8 @@ cloud = WordCloud(
     height=500,                      #pixel size of the graphic
     background_color="#F79C79",      
     stopwords=my_stopwords1,      # the words to leave out
-    colormap="viridis",          # the color palette: try "plasma", "Set2", "Blues"
-    max_words=40,                # only draw the 80 most common words
+    colormap="viridis",          # the color palette (this goes yellow - green - purple)
+    max_words=40,                # only draw the 40 most common words
     random_state=2,
 ).generate(gmail)                
 
