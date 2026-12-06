@@ -2,7 +2,15 @@
 
 [HomePage](README.md)
 
-![passphrase photo](\notebook\passphrase.png)
+##So, now what? 
+
+Mathematically, passwords even with special charecters are all computationally the same difficulty for a hacker to discover - there is no real differrence between roadrunner and r0@drunn3r. Humans use typical patterns. To avoid this & for better security, security professionals now recommend: 
+## **Passphrases**
+A *passphrase* is a combination of 3 or more random words: 
+Example: ### **permpoachpork** 
+For the most secure passwords, go for length and randomness - which in the passphrase comes with the separate words next to each other. 
+
+![passphrase photo](passphrase.png)
 
 | password        |   score |
 |:----------------|--------:|
@@ -35,3 +43,5 @@
 | trendtuskunion  |       4 | 
 | vestvowelwhole  |       4 | 
 | wirywreckzebra  |       4 | 
+
+For more information, from the [University of Kentucky](https://its.uky.edu/news/seven-tips-crafting-strong-passphrase)
