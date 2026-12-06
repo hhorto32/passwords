@@ -1,6 +1,7 @@
 # Home Page
 
 Welcome to my page about commonly used Gmail Passwords. 
+![Passwords](wordcloud.png)
 
 - [Background](about.md) — an example page with embedded tables and images
 - [Patterns](patterns.md)
