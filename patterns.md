@@ -2,6 +2,21 @@
 
 [← Back to home](README.md)
 
+## The Dictionary Attack
+
+#### Think about reading through a dictionary - it's a list of words in a certain order. They get typed in and it's a simple boolean - does it match?
+#### - **Yes** - if so, you've been hacked.
+#### - **No**, the list keeps running. And if you use a common password there's a strong likelihood that no turns into a yes.
+
+## Why This Still Works?
+
+#### Which do you think is the most popular password? 
+*password*
+*John1992*
+*@gmail.com*
+
+#### There's a list of common patterns that most of us do because we want to remember our passwords -  we rely on personal (now publically posted information). We use birthdays, birthyears, our name, our dog's name, our high school, our religion, our favorite bad words and from this data set, most people used simple number patterns - like 12345678 & password. 
+
 ## Visual connections: 
 - Last row of the keyboard: *zxcvbnm*
 - First line pattern: *1092938457*
