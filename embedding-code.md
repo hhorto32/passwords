@@ -21,35 +21,6 @@ Sample:
 | jenniferJ3llyf1sh    |
 | bond007pizza         |
 
-## Running a Code Snippet in the Page (Pyodide)
-<div class="pyodide-snippet">
-<textarea rows="20" spellcheck="false" style="width: 100%; font-family: monospace;">
-pip install zxcvbn
-from zxcvbn import zxcvbn
-import pprint, getpass, sys
-def test_single_password():
-    password = getpass.getpass("[?] Enter your password: ")
-    result = zxcvbn(password)
-    print(f"Value: {result['password']}")
-    print(f"Password Score: {result['score']}/4")
-    print(f"Crack Time: {result['crack_times_display']['offline_slow_hashing_1e4_per_second']}")
-    print(f"Feedback: {result['feedback']['suggestions']}")
-    #pprint.pp(result)
-test_single_password()
-</textarea>
-<button>Run</button>
-<pre></pre>
-</div>
-<script src="assets/pyodide-snippet.js"></script>
-```
-
-- `rows="9"` sets how many lines tall the code box is.
-- You can have several snippets on one page, but include the `<script>` line only **once**, after the last snippet.
-- All the snippets on a page share the same Python session, so a function defined in one snippet can be used in the next.
-- The code in `assets/pyodide-snippet.js` loads Pyodide the first time someone clicks **Run**, so pages stay fast for visitors who only read. The first run takes a few seconds.
-- Packages built into Pyodide, like `numpy` and `pandas`, load automatically when your code imports them.
-- Snippets show printed text only. For charts and whole projects, use JupyterLite (below).
-
 ## Running a Whole Notebook in the Browser (JupyterLite)
 
 This site includes [JupyterLite](https://jupyterlite.readthedocs.io/), a version of Jupyter that runs entirely in the web browser. Visitors can open, edit, and run your notebook without installing Python, Anaconda, or Jupyter. The Python code runs on *their* computer, inside the browser, using [Pyodide](https://pyodide.org/) (Python compiled to WebAssembly).
