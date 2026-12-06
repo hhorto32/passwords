@@ -10,12 +10,12 @@
 
 ## Why This Still Works?
 
-#### Which do you think is the most popular password? 
+### Which do you think is the most popular password? 
 - **password**
 - **John1992**
 - **@gmail.com**
 
-#### There's a list of common patterns that most of us do because we want to remember our passwords -  we rely on personal (now publically posted information). We use birthdays, birthyears, our name, our dog's name, our high school, our religion, our favorite bad words and from this data set, most people used simple number patterns - like 12345678 & password. 
+#### There's a list of common patterns that most of us do because we want to remember our passwords -  we rely on personal (now publically posted information). We use birthdays, birth years, our name, our dog's name, our high school, our religion, our favorite bad words and from this data set, most people used simple number patterns like 12345678 & password. 
 
 ## Visual connections: 
 - Last row of the keyboard: *zxcvbnm*
