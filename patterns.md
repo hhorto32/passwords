@@ -53,3 +53,6 @@
 ## Animals:
 Monkey & Dragon are the most popular passwords involving animals. 
 ![bargraph_animals](/bargraph/animals.png)
+
+[Next →](test_a_password.md) 
+[← Back to home](README.md)
