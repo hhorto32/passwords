@@ -1,6 +1,6 @@
 # Passphrase
 
-[HomePage](README.md)
+[← Back to home](README.md)
 
 ## So, now what? 
 
@@ -45,4 +45,6 @@ For the most secure passwords, go for length and randomness - which in the passp
 | wirywreckzebra  |       4 | 
 
 For more information, from the [University of Kentucky](https://its.uky.edu/news/seven-tips-crafting-strong-passphrase)
+
+
 [← Back to home](README.md)
