@@ -1,62 +1,41 @@
-# Code Examples
+# How Strong is My Password?
 
 [← Back to home](README.md)
 
-## Showing Code with Markdown
+## Try out this password checker from: ZXCVBN
 
-To show code on a page, put it between two lines of three backticks. Add the language name after the first set of backticks to turn on syntax highlighting:
+How does it work? 
+This database has a complied list of commonly used password types - including those covered in the patterns page. Pick a sample password to try or try your own. 
 
-````markdown
-```python
-print("hello world")
-```
-````
-
-Here's a full example:
-
-```python
-# another example, for generating angry text from normal text
-
-def angry(text):
-    text = text.upper() # makes text uppercase
-    exclamations = "!"*len(text)
-    return text + exclamations
-
-print(angry("hello world"))
-```
-
-This is static: visitors can read and copy the code, but can't run it. It looks the same on GitHub.com and on the published site.
+Sample:
+| Sample Password      |
+|----------------------|
+| b0ndOO7              |
+| llamachicken05       |
+| llama1998pizza       |
+| Bond07!              |
+| b0nd007!             |
+| auto!bargraph!afloat |
+| B@nd007!             |
+| B0ndo07!             |
+| jenniferJ3llyf1sh    |
+| bond007pizza         |
 
 ## Running a Code Snippet in the Page (Pyodide)
-
-Here's the same code as a snippet that runs in the browser with [Pyodide](https://pyodide.org/). Click **Run**, then try editing the code and running it again:
-
 <div class="pyodide-snippet">
-<textarea rows="9" spellcheck="false" style="width: 100%; font-family: monospace;">
-# another example, for generating angry text from normal text
-
-def angry(text):
-    text = text.upper() # makes text uppercase
-    exclamations = "!"*len(text)
-    return text + exclamations
-
-print(angry("hello world"))
-</textarea>
-<button>Run</button>
-<pre></pre>
-</div>
-<script src="assets/pyodide-snippet.js"></script>
-
-*(The runnable snippet only works on the published site. On GitHub.com you'll just see the code.)*
-
-### How to Add Your Own
-
-Paste this HTML into any Markdown page and replace the code inside the `<textarea>`:
-
-```html
-<div class="pyodide-snippet">
-<textarea rows="9" spellcheck="false" style="width: 100%; font-family: monospace;">
-print("your code here")
+<textarea rows="20" spellcheck="false" style="width: 100%; font-family: monospace;">
+pip install zxcvbn
+from zxcvbn import zxcvbn
+import pprint, getpass, sys
+def test_single_password():
+    password = getpass.getpass("[?] Enter your password: ")
+    result = zxcvbn(password)
+    print(f"Value: {result['password']}")
+    print(f"Password Score: {result['score']}/4")
+    print(f"Crack Time: {result['crack_times_display']['offline_slow_hashing_1e4_per_second']}")
+    print(f"Feedback: {result['feedback']['suggestions']}")
+    #pprint.pp(result)
+test_single_password()
 </textarea>
 <button>Run</button>
 <pre></pre>
