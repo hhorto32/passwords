@@ -32,7 +32,7 @@ popular_items_df = (
     .reset_index(name="count")
 )
 
-print(popular_items_df.head(10))
+print(popular_items_df.head(50))
 ```
 About the Code:
 After making the data frame, I searched for the column labeled password and then I needed a few different pieces to parse each part of the word:
@@ -46,7 +46,7 @@ After making the data frame, I searched for the column labeled password and then
 - *reset_index* - this was also to rename the new column of aggegate values since this was being reformatted as a data frame. 
 - *print(popular_items_df.head(10))* - I printed the first 50 terms only, because without truncating the data, it crashed jupyter lab, because my data set was large. 
 
-
+I chose 50 to see what happened and if I could find any repeat patterns - like personal information, password & numbers. Below is a curated list of patterns that I found: 
 
 ## Visual connections: 
 - Last row of the keyboard: *zxcvbnm*
