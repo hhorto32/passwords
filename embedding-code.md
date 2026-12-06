@@ -23,13 +23,7 @@ Sample:
 
 ## Running a Whole Notebook in the Browser (JupyterLite)
 
-This site includes [JupyterLite](https://jupyterlite.readthedocs.io/), a version of Jupyter that runs entirely in the web browser. Visitors can open, edit, and run your notebook without installing Python, Anaconda, or Jupyter. The Python code runs on *their* computer, inside the browser, using [Pyodide](https://pyodide.org/) (Python compiled to WebAssembly).
-
-**[Open the example notebook →](notebook/notebooks/index.html?path=week10.ipynb)**
-
-Or try it right here, as an iFrame embedded in this page:
-
-<iframe src="notebook/notebooks/index.html?path=week10.ipynb" width="100%" height="600" style="border: 1px solid #ccc;"></iframe>
+<iframe src="notebook/notebooks/index.html?path=zxcvbn.ipynb" width="100%" height="600" style="border: 1px solid #ccc;"></iframe>
 
 *(The embedded notebook only appears on the published site, not when viewing this file on GitHub.com.)*
 
