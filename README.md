@@ -1,5 +1,5 @@
 # Home Page
-## Passwords from Gmail
+## Looking For Patterns In Gmail Passwords
 
 ![Passwords](wordcloud.png)
 
