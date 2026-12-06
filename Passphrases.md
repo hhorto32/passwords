@@ -1,7 +1,7 @@
-# MY COOL NEW PAGE
+# Passphrase
 
-[here is a link to the homepage](README.md)
-![picture of a dog](Dog_Breeds.jpg)
+[HomePage](README.md)
+
 
 If using plotly, embed otherwise just use a jpg. 
 
