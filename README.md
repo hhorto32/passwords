@@ -7,4 +7,4 @@
 - [Common Patterns](patterns.md) - Visualizing Patterns
 - [How Strong is My Password?](test_a_password.md) - Test Out Your Own
 - [Passphrase](passphrase.md) - Moving Forward - What now?
-- [Code](code.md) - Links to my code files
+- [Code](/notebook.code.md) - Links to my code files
